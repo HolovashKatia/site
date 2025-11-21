@@ -1,0 +1,39 @@
+
+
+/* ABOUT PAGE STYLES */
+.about-page .title {
+    font-size: 2.4rem;
+    margin-bottom: 20px;
+    color: #1b3d2f;
+}
+
+.lead {
+    font-size: 1.2rem;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.styled-list {
+    padding-left: 20px;
+    margin-bottom: 25px;
+}
+.styled-list li {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.owner-box {
+    background: #f6f6f2;
+    border-left: 4px solid #1b3d2f;
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin-top: 25px;
+}
+
+.footer {
+    margin-top: 40px;
+    padding: 15px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #666;
+}
